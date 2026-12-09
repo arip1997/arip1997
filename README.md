@@ -19,7 +19,7 @@
 Saya operator data sekolah dan tim IT yang membangun aplikasi web untuk membantu administrasi sekolah.
 
 - 🏫 **Peran:** Operator Dapodik & tim IT sekolah
-- 🎓 **Sedang belajar:** Politeknik Negeri Malang
+- 🎓 **Fresh Graduate:** Politeknik Negeri Malang
 - 🛠️ **Fokus:** Aplikasi web untuk absensi, nilai, rapor, dan data siswa
 - 🌱 **Sedang memperdalam:** Teknologi AI, Framework, serta Web Builder
 - 💬 **Kontak:** [ariefr.santoso@gmail.com](mailto:ariefr.santoso@gmail.com)
