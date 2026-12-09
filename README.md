@@ -77,7 +77,6 @@ Saya operator data sekolah dan tim IT yang membangun aplikasi web untuk membantu
 #### 📋 Absensi Sekolah
 Absensi berbasis radius GPS dan QR **Kartu Absensi**.
 
-[![Repo](https://img.shields.io/badge/Lihat_Repo-0D1117?style=flat-square&logo=github)](https://github.com/arip1997/absensi-geolokasi-sekolah)
 ![Status](https://img.shields.io/badge/status-aktif-brightgreen?style=flat-square)
 
 </td>
